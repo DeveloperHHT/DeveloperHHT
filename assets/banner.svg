@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="t d">
+  <title id="t">Hasan Hüseyin Tayap, AI Engineer</title>
+  <desc id="d">An agent run: a request goes through planner, retrieval, tools and evals around an H²T core, each step logs a line, then the answer appears.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#11162a"/></linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#7c5cff" stop-opacity="0.35"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sweepFill" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0.7"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity="0.035"/></pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="card"><rect width="1200" height="400" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .wire { stroke: #30363d; stroke-width: 1.6; }
+    .wire-on { stroke: url(#brand); stroke-width: 2.2; }
+    .packet { stroke: #22d3ee; stroke-width: 3.2; stroke-linecap: round; stroke-dasharray: 16 100; filter: url(#soft); }
+    .node { fill: #161b22; stroke: #30363d; stroke-width: 1.2; }
+    .node-on { fill: #161b22; stroke: url(#brand); stroke-width: 2; filter: url(#soft); }
+    .label { fill: #8b949e; font-size: 15px; font-weight: 600; }
+    .dot { fill: #484f58; }
+    .dot-done { fill: #34d399; }
+    .trace { fill: #c9d1d9; font-size: 15px; }
+    .check { fill: #34d399; }
+    .answer { fill: url(#brand); font-size: 16px; font-weight: 700; }
+    .orbit { fill: none; stroke: #30363d; stroke-width: 1.2; stroke-dasharray: 3 7; transform-box: view-box; transform-origin: 932px 200px; animation: rot 60s linear infinite; }
+    .sweep { transform-box: view-box; transform-origin: 932px 200px; animation: rot 5.5s linear infinite; }
+    .exp { animation: breathe 2.8s ease-in-out infinite; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes rot { to { transform: rotate(360deg) } }
+    @keyframes breathe { 0%, 100% { opacity: .7 } 50% { opacity: 1 } }
+    @keyframes blink { 50% { opacity: 0 } }
+    @keyframes answer { 0%, 54% { opacity: 0 } 57%, 88% { opacity: 1 } 92%, 100% { opacity: 0 } }
+    
+    @keyframes act0 { 0%, 5.5% { opacity: 0 } 6%, 17% { opacity: 1 } 18%, 100% { opacity: 0 } }
+    @keyframes done0 { 0%, 17% { opacity: 0 } 18%, 88% { opacity: 1 } 92%, 100% { opacity: 0 } }
+    @keyframes pkt0 { 0%, 6% { opacity: 0; stroke-dashoffset: 100 } 6.3% { opacity: 1; stroke-dashoffset: 100 } 17% { opacity: 1; stroke-dashoffset: -18 } 17.3%, 100% { opacity: 0; stroke-dashoffset: -18 } }
+    @keyframes line0 { 0%, 6% { opacity: 0; transform: translateX(-8px) } 8%, 88% { opacity: 1; transform: none } 92%, 100% { opacity: 0 } }
+    @keyframes spin0 { 0%, 6% { opacity: 0 } 6.5%, 17% { opacity: 1 } 17.5%, 100% { opacity: 0 } }
+    @keyframes act1 { 0%, 17.5% { opacity: 0 } 18%, 29% { opacity: 1 } 30%, 100% { opacity: 0 } }
+    @keyframes done1 { 0%, 29% { opacity: 0 } 30%, 88% { opacity: 1 } 92%, 100% { opacity: 0 } }
+    @keyframes pkt1 { 0%, 18% { opacity: 0; stroke-dashoffset: 100 } 18.3% { opacity: 1; stroke-dashoffset: 100 } 29% { opacity: 1; stroke-dashoffset: -18 } 29.3%, 100% { opacity: 0; stroke-dashoffset: -18 } }
+    @keyframes line1 { 0%, 18% { opacity: 0; transform: translateX(-8px) } 20%, 88% { opacity: 1; transform: none } 92%, 100% { opacity: 0 } }
+    @keyframes spin1 { 0%, 18% { opacity: 0 } 18.5%, 29% { opacity: 1 } 29.5%, 100% { opacity: 0 } }
+    @keyframes act2 { 0%, 29.5% { opacity: 0 } 30%, 41% { opacity: 1 } 42%, 100% { opacity: 0 } }
+    @keyframes done2 { 0%, 41% { opacity: 0 } 42%, 88% { opacity: 1 } 92%, 100% { opacity: 0 } }
+    @keyframes pkt2 { 0%, 30% { opacity: 0; stroke-dashoffset: 100 } 30.3% { opacity: 1; stroke-dashoffset: 100 } 41% { opacity: 1; stroke-dashoffset: -18 } 41.3%, 100% { opacity: 0; stroke-dashoffset: -18 } }
+    @keyframes line2 { 0%, 30% { opacity: 0; transform: translateX(-8px) } 32%, 88% { opacity: 1; transform: none } 92%, 100% { opacity: 0 } }
+    @keyframes spin2 { 0%, 30% { opacity: 0 } 30.5%, 41% { opacity: 1 } 41.5%, 100% { opacity: 0 } }
+    @keyframes act3 { 0%, 41.5% { opacity: 0 } 42%, 53% { opacity: 1 } 54%, 100% { opacity: 0 } }
+    @keyframes done3 { 0%, 53% { opacity: 0 } 54%, 88% { opacity: 1 } 92%, 100% { opacity: 0 } }
+    @keyframes pkt3 { 0%, 42% { opacity: 0; stroke-dashoffset: 100 } 42.3% { opacity: 1; stroke-dashoffset: 100 } 53% { opacity: 1; stroke-dashoffset: -18 } 53.3%, 100% { opacity: 0; stroke-dashoffset: -18 } }
+    @keyframes line3 { 0%, 42% { opacity: 0; transform: translateX(-8px) } 44%, 88% { opacity: 1; transform: none } 92%, 100% { opacity: 0 } }
+    @keyframes spin3 { 0%, 42% { opacity: 0 } 42.5%, 53% { opacity: 1 } 53.5%, 100% { opacity: 0 } }
+    
+    .act0 { animation: act0 9s linear infinite; }
+    .done0 { animation: done0 9s linear infinite; }
+    .pkt0 { animation: pkt0 9s linear infinite; }
+    .line0 { animation: line0 9s ease-out infinite; }
+    .spin0 { animation: spin0 9s linear infinite; }
+    .act1 { animation: act1 9s linear infinite; }
+    .done1 { animation: done1 9s linear infinite; }
+    .pkt1 { animation: pkt1 9s linear infinite; }
+    .line1 { animation: line1 9s ease-out infinite; }
+    .spin1 { animation: spin1 9s linear infinite; }
+    .act2 { animation: act2 9s linear infinite; }
+    .done2 { animation: done2 9s linear infinite; }
+    .pkt2 { animation: pkt2 9s linear infinite; }
+    .line2 { animation: line2 9s ease-out infinite; }
+    .spin2 { animation: spin2 9s linear infinite; }
+    .act3 { animation: act3 9s linear infinite; }
+    .done3 { animation: done3 9s linear infinite; }
+    .pkt3 { animation: pkt3 9s linear infinite; }
+    .line3 { animation: line3 9s ease-out infinite; }
+    .spin3 { animation: spin3 9s linear infinite; }
+    .ans { animation: answer 9s ease-out infinite; }
+    /* Reduced motion: no animation; the finished run is shown (base state below). */
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      [class^="act"], [class^="pkt"], [class^="spin"] { opacity: 0; }
+    }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <rect width="1200" height="400" fill="url(#grid)"/>
+    <circle cx="932" cy="200" r="230" fill="url(#halo)"/>
+
+    <!-- Identity -->
+    <rect x="64" y="40" width="74" height="50" rx="13" fill="#161b22" stroke="url(#brand)" stroke-width="2"/>
+    <text class="sans" x="77" y="77" fill="#f0f6fc" font-size="28" font-weight="800">H<tspan class="exp" fill="url(#brand)" font-size="17" dy="-12">2</tspan><tspan dy="12">T</tspan></text>
+    <text class="mono" x="158" y="72" fill="#8b949e" font-size="16">$ agent.run("profile")<tspan class="cursor" fill="#22d3ee">▍</tspan></text>
+    <text class="sans" x="64" y="154" fill="#f0f6fc" font-size="52" font-weight="800" letter-spacing="-1">Hasan Hüseyin Tayap</text>
+    <text class="sans" x="64" y="194" fill="url(#brand)" font-size="26" font-weight="700">AI Engineer</text>
+    <text class="sans" x="64" y="228" fill="#c9d1d9" font-size="18">LLM agents · RAG · Computer vision · Industrial AI</text>
+
+    <!-- Trace -->
+  <g class="line0">
+    <circle class="check" cx="72" cy="265" r="5"/>
+    <text class="mono trace" x="88" y="270">planner · split the request into steps</text>
+  </g>
+  <g class="line1">
+    <circle class="check" cx="72" cy="290" r="5"/>
+    <text class="mono trace" x="88" y="295">rag · fetch the right documents</text>
+  </g>
+  <g class="line2">
+    <circle class="check" cx="72" cy="315" r="5"/>
+    <text class="mono trace" x="88" y="320">tools · call APIs and databases</text>
+  </g>
+  <g class="line3">
+    <circle class="check" cx="72" cy="340" r="5"/>
+    <text class="mono trace" x="88" y="345">evals · check the answer before it ships</text>
+  </g>
+    <text class="sans answer ans" x="64" y="380">→ agents that call tools, read the right documents and get measured</text>
+
+    <!-- Agent graph -->
+    <circle class="orbit" cx="932" cy="200" r="92"/>
+    
+  <g><line class="wire" x1="932" y1="142" x2="932" y2="76"/>
+    <line class="wire-on done0" x1="932" y1="142" x2="932" y2="76"/>
+    <line class="wire-on act0" x1="932" y1="142" x2="932" y2="76"/>
+    <line class="packet pkt0" x1="932" y1="142" x2="932" y2="76" pathLength="100" opacity="0"/>
+    <rect class="node" x="878.5" y="33" width="107" height="34" rx="17"/>
+    <rect class="node-on act0" x="878.5" y="33" width="107" height="34" rx="17"/>
+    <circle class="dot" cx="896.5" cy="50" r="4.5"/>
+    <circle class="dot-done done0" cx="896.5" cy="50" r="4.5"/>
+    <text class="sans label" x="909.5" y="55">Planner</text>
+  </g>
+  <g><line class="wire" x1="982.2" y1="171" x2="1039.4" y2="138"/>
+    <line class="wire-on done1" x1="982.2" y1="171" x2="1039.4" y2="138"/>
+    <line class="wire-on act1" x1="982.2" y1="171" x2="1039.4" y2="138"/>
+    <line class="packet pkt1" x1="982.2" y1="171" x2="1039.4" y2="138" pathLength="100" opacity="0"/>
+    <rect class="node" x="1026.4" y="108" width="71" height="34" rx="17"/>
+    <rect class="node-on act1" x="1026.4" y="108" width="71" height="34" rx="17"/>
+    <circle class="dot" cx="1044.4" cy="125" r="4.5"/>
+    <circle class="dot-done done1" cx="1044.4" cy="125" r="4.5"/>
+    <text class="sans label" x="1057.4" y="130">RAG</text>
+  </g>
+  <g><line class="wire" x1="982.2" y1="229" x2="1039.4" y2="262"/>
+    <line class="wire-on done2" x1="982.2" y1="229" x2="1039.4" y2="262"/>
+    <line class="wire-on act2" x1="982.2" y1="229" x2="1039.4" y2="262"/>
+    <line class="packet pkt2" x1="982.2" y1="229" x2="1039.4" y2="262" pathLength="100" opacity="0"/>
+    <rect class="node" x="1017.4000000000001" y="258" width="89" height="34" rx="17"/>
+    <rect class="node-on act2" x="1017.4000000000001" y="258" width="89" height="34" rx="17"/>
+    <circle class="dot" cx="1035.4" cy="275" r="4.5"/>
+    <circle class="dot-done done2" cx="1035.4" cy="275" r="4.5"/>
+    <text class="sans label" x="1048.4" y="280">Tools</text>
+  </g>
+  <g><line class="wire" x1="932" y1="258" x2="932" y2="324"/>
+    <line class="wire-on done3" x1="932" y1="258" x2="932" y2="324"/>
+    <line class="wire-on act3" x1="932" y1="258" x2="932" y2="324"/>
+    <line class="packet pkt3" x1="932" y1="258" x2="932" y2="324" pathLength="100" opacity="0"/>
+    <rect class="node" x="887.5" y="333" width="89" height="34" rx="17"/>
+    <rect class="node-on act3" x="887.5" y="333" width="89" height="34" rx="17"/>
+    <circle class="dot" cx="905.5" cy="350" r="4.5"/>
+    <circle class="dot-done done3" cx="905.5" cy="350" r="4.5"/>
+    <text class="sans label" x="918.5" y="355">Evals</text>
+  </g>
+  <g><line class="wire" x1="881.8" y1="229" x2="824.6" y2="262"/>
+    <rect class="node" x="753.1" y="258" width="98" height="34" rx="17"/>
+    
+    <circle class="dot" cx="771.1" cy="275" r="4.5"/>
+    
+    <text class="sans label" x="784.1" y="280">Deploy</text>
+  </g>
+  <g><line class="wire" x1="881.8" y1="171" x2="824.6" y2="138"/>
+    <rect class="node" x="753.1" y="108" width="98" height="34" rx="17"/>
+    
+    <circle class="dot" cx="771.1" cy="125" r="4.5"/>
+    
+    <text class="sans label" x="784.1" y="130">Vision</text>
+  </g>
+    <g class="sweep"><path d="M 932 124 A 76 76 0 0 1 997.8 162" fill="none" stroke="url(#sweepFill)" stroke-width="4" stroke-linecap="round"/></g>
+    <circle cx="932" cy="200" r="58" fill="url(#brand)"/>
+    <circle cx="932" cy="200" r="54" fill="#0d1117"/>
+    <text class="sans" x="932" y="213" text-anchor="middle" fill="#f0f6fc" font-size="38" font-weight="800">H<tspan class="exp" fill="url(#brand)" font-size="22" dy="-16">2</tspan><tspan dy="16">T</tspan></text>
+    <circle cx="970" cy="162" r="6" fill="#34d399" stroke="#0d1117" stroke-width="3"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="399" rx="22" fill="none" stroke="#30363d"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 46" width="236" height="46" role="img" aria-label="What do you build?">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+  <style>
+    .t { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15px; fill: #e6edf3; }
+    .p { animation: p 2.4s ease-in-out infinite; } @keyframes p { 50% { opacity: .45 } }
+    @media (prefers-reduced-motion: reduce) { .p { animation: none } }
+  </style>
+  <rect x="1" y="1" width="234" height="44" rx="22" fill="#161b22" stroke="url(#g)" stroke-width="1.6"/>
+  <text class="t" x="20" y="28"><tspan class="p" fill="#22d3ee">›</tspan> What do you build?</text>
+</svg>
