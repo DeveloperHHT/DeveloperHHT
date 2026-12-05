@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" role="img" aria-labelledby="t d">
+  <title id="t">RAG Document Assistant: a question answered with a source, a question refused, and the quality numbers</title>
+  <desc id="d">A looping demo. First the assistant is asked how often to descale a coffee machine; it ranks three passages (65%, 39%, 32%) and answers with a citation. Then it is asked for the capital of France, finds nothing relevant (2%) and refuses. On the right, the evaluation results: 32 of 32 core questions, 5 of 5 unknown questions refused, 100% right passage first, and 1 of 4 questions with other wording.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#bc8cff"/></linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .txt { fill: #e6edf3; } .dim { fill: #7d8590; } .accent { fill: #58a6ff; }
+    .wipe, .bar { transform-box: fill-box; transform-origin: left center; }
+    .shine { animation: shine 4s ease-in-out infinite; }
+    @keyframes shine { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+    @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes k1 { 0.00% { opacity: 0; } 0.00% { opacity: 0; } 1.56% { opacity: 1; } 52.50% { opacity: 1; } 54.06% { opacity: 0; } 100.00% { opacity: 0; } }
+    .k1 { animation: k1 16.0s linear infinite; }
+    @keyframes k2 { 0.00% { transform: scaleX(0); } 2.50% { transform: scaleX(0); } 13.75% { transform: scaleX(1); } 52.50% { transform: scaleX(1); } 54.06% { transform: scaleX(0); } 100.00% { transform: scaleX(0); } }
+    .k2 { animation: k2 16.0s linear infinite; }
+    @keyframes k3 { 0.00% { opacity: 0; } 16.25% { opacity: 0; } 17.50% { opacity: 1; } 52.50% { opacity: 1; } 53.75% { opacity: 0; } 100.00% { opacity: 0; } }
+    .k3 { animation: k3 16.0s linear infinite; }
+    @keyframes k4 { 0.00% { transform: scaleX(0); } 16.25% { transform: scaleX(0); } 20.62% { transform: scaleX(0.65); } 52.50% { transform: scaleX(0.65); } 54.06% { transform: scaleX(0); } 100.00% { transform: scaleX(0); } }
+    .k4 { animation: k4 16.0s linear infinite; }
+    @keyframes k5 { 0.00% { opacity: 0; } 18.12% { opacity: 0; } 19.38% { opacity: 1; } 52.50% { opacity: 1; } 53.75% { opacity: 0; } 100.00% { opacity: 0; } }
+    .k5 { animation: k5 16.0s linear infinite; }
+    @keyframes k6 { 0.00% { transform: scaleX(0); } 18.12% { transform: scaleX(0); } 22.50% { transform: scaleX(0.39); } 52.50% { transform: scaleX(0.39); } 54.06% { transform: scaleX(0); } 100.00% { transform: scaleX(0); } }
+    .k6 { animation: k6 16.0s linear infinite; }
+    @keyframes k7 { 0.00% { opacity: 0; } 20.00% { opacity: 0; } 21.25% { opacity: 1; } 52.50% { opacity: 1; } 53.75% { opacity: 0; } 100.00% { opacity: 0; } }
+    .k7 { animation: k7 16.0s linear infinite; }
+    @keyframes k8 { 0.00% { transform: scaleX(0); } 20.00% { transform: scaleX(0); } 24.38% { transform: scaleX(0.32); } 52.50% { transform: scaleX(0.32); } 54.06% { transform: scaleX(0); } 100.00% { transform: scaleX(0); } }
+    .k8 { animation: k8 16.0s linear infinite; }
+    @keyframes k9 { 0.00% { opacity: 0; } 26.25% { opacity: 0; } 27.81% { opacity: 1; } 52.50% { opacity: 1; } 54.06% { opacity: 0; } 100.00% { opacity: 0; } }
+    .k9 { animation: k9 16.0s linear infinite; }
+    @keyframes k10 { 0.00% { transform: scaleX(0); } 28.12% { transform: scaleX(0); } 37.50% { transform: scaleX(1); } 52.50% { transform: scaleX(1); } 54.06% { transform: scaleX(0); } 100.00% { transform: scaleX(0); } }
+    .k10 { animation: k10 16.0s linear infinite; }
+    @keyframes k11 { 0.00% { transform: scaleX(0); } 37.50% { transform: scaleX(0); } 42.50% { transform: scaleX(1); } 52.50% { transform: scaleX(1); } 54.06% { transform: scaleX(0); } 100.00% { transform: scaleX(0); } }
+    .k11 { animation: k11 16.0s linear infinite; }
+    @keyframes k12 { 0.00% { opacity: 0; } 43.12% { opacity: 0; } 44.69% { opacity: 1; } 52.50% { opacity: 1; } 54.06% { opacity: 0; } 100.00% { opacity: 0; } }
+    .k12 { animation: k12 16.0s linear infinite; }
+    @keyframes k13 { 0.00% { opacity: 0; } 43.75% { opacity: 0; } 45.31% { opacity: 1; } 52.50% { opacity: 1; } 54.06% { opacity: 0; } 100.00% { opacity: 0; } }
+    .k13 { animation: k13 16.0s linear infinite; }
+    @keyframes k14 { 0.00% { opacity: 0; } 54.37% { opacity: 0; } 55.94% { opacity: 1; } 98.75% { opacity: 1; } 100.00% { opacity: 0; } 100.00% { opacity: 0; } }
+    .k14 { animation: k14 16.0s linear infinite; }
+    @keyframes k15 { 0.00% { transform: scaleX(0); } 56.88% { transform: scaleX(0); } 68.12% { transform: scaleX(1); } 98.75% { transform: scaleX(1); } 100.00% { transform: scaleX(0); } 100.00% { transform: scaleX(0); } }
+    .k15 { animation: k15 16.0s linear infinite; }
+    @keyframes k16 { 0.00% { opacity: 0; } 70.62% { opacity: 0; } 71.87% { opacity: 1; } 98.75% { opacity: 1; } 100.00% { opacity: 0; } 100.00% { opacity: 0; } }
+    .k16 { animation: k16 16.0s linear infinite; }
+    @keyframes k17 { 0.00% { transform: scaleX(0); } 70.62% { transform: scaleX(0); } 75.00% { transform: scaleX(0.02); } 98.75% { transform: scaleX(0.02); } 100.00% { transform: scaleX(0); } 100.00% { transform: scaleX(0); } }
+    .k17 { animation: k17 16.0s linear infinite; }
+    @keyframes k18 { 0.00% { opacity: 0; } 72.50% { opacity: 0; } 73.75% { opacity: 1; } 98.75% { opacity: 1; } 100.00% { opacity: 0; } 100.00% { opacity: 0; } }
+    .k18 { animation: k18 16.0s linear infinite; }
+    @keyframes k19 { 0.00% { transform: scaleX(0); } 72.50% { transform: scaleX(0); } 76.88% { transform: scaleX(0.02); } 98.75% { transform: scaleX(0.02); } 100.00% { transform: scaleX(0); } 100.00% { transform: scaleX(0); } }
+    .k19 { animation: k19 16.0s linear infinite; }
+    @keyframes k20 { 0.00% { opacity: 0; } 80.62% { opacity: 0; } 82.19% { opacity: 1; } 98.75% { opacity: 1; } 100.00% { opacity: 0; } 100.00% { opacity: 0; } }
+    .k20 { animation: k20 16.0s linear infinite; }
+    @keyframes k21 { 0.00% { transform: scaleX(0); } 82.50% { transform: scaleX(0); } 91.88% { transform: scaleX(1); } 98.75% { transform: scaleX(1); } 100.00% { transform: scaleX(0); } 100.00% { transform: scaleX(0); } }
+    .k21 { animation: k21 16.0s linear infinite; }
+    @keyframes k22 { 0.00% { opacity: 0; } 92.50% { opacity: 0; } 94.06% { opacity: 1; } 98.75% { opacity: 1; } 100.00% { opacity: 0; } 100.00% { opacity: 0; } }
+    .k22 { animation: k22 16.0s linear infinite; }
+    @keyframes k23 { 0.00% { stroke-dashoffset: 213.6; } 3.75% { stroke-dashoffset: 213.6; } 13.75% { stroke-dashoffset: 0.0; } 94.38% { stroke-dashoffset: 0.0; } 96.88% { stroke-dashoffset: 213.6; } 100.00% { stroke-dashoffset: 213.6; } }
+    .k23 { animation: k23 16.0s linear infinite; }
+    @keyframes k24 { 0.00% { stroke-dashoffset: 213.6; } 5.62% { stroke-dashoffset: 213.6; } 15.62% { stroke-dashoffset: 0.0; } 94.38% { stroke-dashoffset: 0.0; } 96.88% { stroke-dashoffset: 213.6; } 100.00% { stroke-dashoffset: 213.6; } }
+    .k24 { animation: k24 16.0s linear infinite; }
+    @keyframes k25 { 0.00% { stroke-dashoffset: 213.6; } 7.50% { stroke-dashoffset: 213.6; } 17.50% { stroke-dashoffset: 0.0; } 94.38% { stroke-dashoffset: 0.0; } 96.88% { stroke-dashoffset: 213.6; } 100.00% { stroke-dashoffset: 213.6; } }
+    .k25 { animation: k25 16.0s linear infinite; }
+    @keyframes k26 { 0.00% { stroke-dashoffset: 213.6; } 9.38% { stroke-dashoffset: 213.6; } 19.38% { stroke-dashoffset: 160.2; } 94.38% { stroke-dashoffset: 160.2; } 96.88% { stroke-dashoffset: 213.6; } 100.00% { stroke-dashoffset: 213.6; } }
+    .k26 { animation: k26 16.0s linear infinite; }
+  </style>
+
+  <rect x="1" y="1" width="998" height="378" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect class="shine" x="1" y="1" width="998" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- left: the assistant -->
+  <circle cx="30" cy="30" r="5" fill="#ff5f56"/><circle cx="48" cy="30" r="5" fill="#ffbd2e"/><circle cx="66" cy="30" r="5" fill="#27c93f"/>
+  <text class="sans dim" x="90" y="34" font-size="12.5">RAG Document Assistant · local mode, no API key</text>
+  <line x1="24" y1="52" x2="600" y2="52" stroke="#21262d"/>
+  <text class="mono dim" x="40" y="78" font-size="12">answers come from the six sample documents</text>
+  <g class="k1"><text class="mono accent" x="40" y="100" font-size="16" >›</text><clipPath id="c2"><rect class="wipe k2" x="58" y="82" width="455" height="26"/></clipPath><text class="mono txt" x="58" y="100" font-size="16" clip-path="url(#c2)">How often should I descale the Nimbus machine?</text><text class="mono dim" x="40" y="134" font-size="12" >search</text><g class="k3"><text class="mono dim" x="40" y="154" font-size="12" >Nimbus-Barista-300-Manual · Descaling</text><rect x="372" y="144" width="140" height="8" rx="4" fill="#21262d"/><rect class="bar k4" x="372" y="144" width="140" height="8" rx="4" fill="url(#accent)"/><text class="mono txt" x="522" y="154" font-size="12" >65%</text></g><g class="k5"><text class="mono dim" x="40" y="180" font-size="12" >Nimbus-Barista-300-Manual · Warranty</text><rect x="372" y="170" width="140" height="8" rx="4" fill="#21262d"/><rect class="bar k6" x="372" y="170" width="140" height="8" rx="4" fill="url(#accent)"/><text class="mono txt" x="522" y="180" font-size="12" >39%</text></g><g class="k7"><text class="mono dim" x="40" y="206" font-size="12" >Nimbus-Barista-300-Manual · First start</text><rect x="372" y="196" width="140" height="8" rx="4" fill="#21262d"/><rect class="bar k8" x="372" y="196" width="140" height="8" rx="4" fill="url(#accent)"/><text class="mono txt" x="522" y="206" font-size="12" >32%</text></g><g class="k9"><rect x="40" y="232" width="150" height="24" rx="12" fill="#0f2d1c" stroke="#3fb950" stroke-opacity=".55"/><text class="sans" x="56" y="249" font-size="12" font-weight="700" fill="#56d364">Cites its sources</text></g><clipPath id="c10"><rect class="wipe k10" x="40" y="271" width="482" height="25"/></clipPath><text class="mono txt" x="40" y="288" font-size="15" clip-path="url(#c10)">Descale the machine every 3 months, or every 6 weeks</text><clipPath id="c11"><rect class="wipe k11" x="40" y="293" width="308" height="25"/></clipPath><text class="mono txt" x="40" y="310" font-size="15" clip-path="url(#c11)">if you live in a hard water area.</text><g class="k12"><rect x="356" y="296" width="24" height="18" rx="6" fill="url(#accent)"/><text class="sans" x="362" y="309" font-size="12" font-weight="700" fill="#0d1117">1</text></g><g class="k13"><text class="mono dim" x="40" y="336" font-size="11.5" >[1] Nimbus-Barista-300-Manual.md · Descaling</text></g></g>
+  <g class="k14"><text class="mono accent" x="40" y="100" font-size="16" >›</text><clipPath id="c15"><rect class="wipe k15" x="58" y="82" width="299" height="26"/></clipPath><text class="mono txt" x="58" y="100" font-size="16" clip-path="url(#c15)">What is the capital of France?</text><text class="mono dim" x="40" y="134" font-size="12" >search</text><g class="k16"><text class="mono dim" x="40" y="154" font-size="12" >Office-Visitor-Notes · Wi-Fi and parking</text><rect x="372" y="144" width="140" height="8" rx="4" fill="#21262d"/><rect class="bar k17" x="372" y="144" width="140" height="8" rx="4" fill="#f0883e"/><text class="mono txt" x="522" y="154" font-size="12" >2%</text></g><g class="k18"><text class="mono dim" x="40" y="180" font-size="12" >Trailhead-Bike-Maintenance · Tyre pressure</text><rect x="372" y="170" width="140" height="8" rx="4" fill="#21262d"/><rect class="bar k19" x="372" y="170" width="140" height="8" rx="4" fill="#f0883e"/><text class="mono txt" x="522" y="180" font-size="12" >2%</text></g><g class="k20"><rect x="40" y="232" width="178" height="24" rx="12" fill="#3d2a12" stroke="#f0883e" stroke-opacity=".55"/><text class="sans" x="56" y="249" font-size="12" font-weight="700" fill="#f0a35e">Not in your documents</text></g><clipPath id="c21"><rect class="wipe k21" x="40" y="271" width="363" height="25"/></clipPath><text class="mono txt" x="40" y="288" font-size="15" clip-path="url(#c21)">I could not find this in the documents.</text><g class="k22"><text class="sans dim" x="40" y="316" font-size="12.5" >Closest passages score 2%. It says so instead of guessing.</text></g></g>
+
+  <!-- right: the quality gate -->
+  <line x1="620" y1="24" x2="620" y2="356" stroke="#21262d"/>
+  <text class="sans txt" x="640" y="40" font-size="15" font-weight="700">Measured, not claimed</text>
+  <text class="sans dim" x="640" y="58" font-size="12">36 questions, run on every push</text>
+  <g><circle cx="738" cy="128" r="34" fill="none" stroke="#21262d" stroke-width="8"/><circle class="ring k23" cx="738" cy="128" r="34" fill="none" stroke="#3fb950" stroke-width="8" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="213.6" transform="rotate(-90 738 128)"/><text class="sans txt" x="738" y="134" font-size="17" font-weight="700" text-anchor="middle">32/32</text><text class="sans txt" x="738" y="184" font-size="12.5" font-weight="600" text-anchor="middle">Core questions</text><text class="sans dim" x="738" y="200" font-size="11" text-anchor="middle">answered and cited</text></g><g><circle cx="896" cy="128" r="34" fill="none" stroke="#21262d" stroke-width="8"/><circle class="ring k24" cx="896" cy="128" r="34" fill="none" stroke="#3fb950" stroke-width="8" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="213.6" transform="rotate(-90 896 128)"/><text class="sans txt" x="896" y="134" font-size="17" font-weight="700" text-anchor="middle">5/5</text><text class="sans txt" x="896" y="184" font-size="12.5" font-weight="600" text-anchor="middle">Unknown refused</text><text class="sans dim" x="896" y="200" font-size="11" text-anchor="middle">no guessing</text></g><g><circle cx="738" cy="262" r="34" fill="none" stroke="#21262d" stroke-width="8"/><circle class="ring k25" cx="738" cy="262" r="34" fill="none" stroke="#58a6ff" stroke-width="8" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="213.6" transform="rotate(-90 738 262)"/><text class="sans txt" x="738" y="268" font-size="17" font-weight="700" text-anchor="middle">100%</text><text class="sans txt" x="738" y="318" font-size="12.5" font-weight="600" text-anchor="middle">Right passage first</text><text class="sans dim" x="738" y="334" font-size="11" text-anchor="middle">hit at rank 1</text></g><g><circle cx="896" cy="262" r="34" fill="none" stroke="#21262d" stroke-width="8"/><circle class="ring k26" cx="896" cy="262" r="34" fill="none" stroke="#f0883e" stroke-width="8" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="213.6" transform="rotate(-90 896 262)"/><text class="sans txt" x="896" y="268" font-size="17" font-weight="700" text-anchor="middle">1/4</text><text class="sans txt" x="896" y="318" font-size="12.5" font-weight="600" text-anchor="middle">Other wording</text><text class="sans dim" x="896" y="334" font-size="11" text-anchor="middle">the honest weak spot</text></g>
+  <text class="sans dim" x="640" y="366" font-size="10.5">The core set was used while tuning; the other-wording set was not.</text>
+</svg>
